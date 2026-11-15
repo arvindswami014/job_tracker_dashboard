@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-14T10:00:03.781341",
+  "generated_at": "2026-11-15T21:55:39.709280",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
-  "cumulative_top25_count": 201,
+  "cumulative_top25_count": 202,
   "status_counts": {
-    "Discovered": 944,
+    "Discovered": 948,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1227,
+      "count": 1226,
       "errors": 0
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "reed",
-      "count": 326,
+      "count": 323,
       "errors": 0
     },
     {
@@ -82,7 +82,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 116d old (stale)"
+        "posted: 117d old (stale)"
       ]
     },
     {
@@ -103,7 +103,7 @@
         "sponsorship: register-inferred",
         "level: lead",
         "role fit: tier1",
-        "posted: 1d old"
+        "posted: 2d old"
       ]
     },
     {
@@ -124,7 +124,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 38d old"
+        "posted: 39d old"
       ]
     },
     {
@@ -145,7 +145,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 94d old (stale)"
+        "posted: 95d old (stale)"
       ]
     },
     {
@@ -166,7 +166,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 61d old (stale)"
+        "posted: 62d old (stale)"
       ]
     },
     {
@@ -187,7 +187,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 28d old"
+        "posted: 29d old"
       ]
     },
     {
@@ -444,7 +444,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 41d old"
+        "posted: 42d old"
       ]
     },
     {
@@ -465,7 +465,28 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 5d old"
+        "posted: 6d old"
+      ]
+    },
+    {
+      "job_id": "JH-1030",
+      "company": "Hackajob Ltd",
+      "role": "Senior Platform Engineer - AWS",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5965619655?se=sIOl2j_h8RGNl561rfNY_A&utm_medium=api&utm_source=1d9ce82d&v=713244EE9D369629C64EAF8F4EFB4ED1CC89AC85",
+      "composite": 81,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 1d old"
       ]
     },
     {
@@ -486,49 +507,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 3d old"
-      ]
-    },
-    {
-      "job_id": "JH-0946",
-      "company": "TP ICAP Group Services Ltd",
-      "role": "Senior DevOps Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5948199093?se=Tq5V10Pb8RGMj86c16zqBQ&utm_medium=api&utm_source=1d9ce82d&v=CC7E2F6F5E249D90E8D5F89F225FB8735A822670",
-      "composite": 86,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 89,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 14d old"
-      ]
-    },
-    {
-      "job_id": "JH-0812",
-      "company": "Datadog",
-      "role": "Senior Network Engineer, Office Technology",
-      "url": "https://careers.datadoghq.com/detail/8267561/?gh_jid=8267561",
-      "composite": 96,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 30d old"
+        "posted: 4d old"
       ]
     },
     {
@@ -549,7 +528,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 4d old"
+        "posted: 5d old"
       ]
     },
     {
@@ -570,7 +549,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 6d old"
+        "posted: 7d old"
       ]
     },
     {
@@ -591,7 +570,28 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 6d old"
+        "posted: 7d old"
+      ]
+    },
+    {
+      "job_id": "JH-0903",
+      "company": "Microlise",
+      "role": "Senior DevOps Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5939830323?se=eOY4MyXR8RGOYfWuCF2d0w&utm_medium=api&utm_source=1d9ce82d&v=E6A5ECACD1B7AD268617BE5FDD240A7EA7B43586",
+      "composite": 88,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 88,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 22d old"
       ]
     }
   ],
@@ -601,7 +601,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 118
+      "days_since": 119
     }
   ]
 }
