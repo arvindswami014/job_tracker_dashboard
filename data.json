@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-15T21:55:39.709280",
+  "generated_at": "2026-11-18T23:02:08.706490",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
-  "cumulative_top25_count": 202,
+  "cumulative_top25_count": 205,
   "status_counts": {
-    "Discovered": 948,
+    "Discovered": 976,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -27,7 +27,7 @@
     },
     {
       "name": "reed",
-      "count": 323,
+      "count": 327,
       "errors": 0
     },
     {
@@ -36,7 +36,33 @@
       "errors": 0
     }
   ],
-  "new_sponsors": [],
+  "new_sponsors": [
+    "180 Studios Software (UK) Limited",
+    "AI Technology Consulting ltd",
+    "AKA INNOVATIONS POWER & ELECTRICAL ENGINEERING LTD",
+    "Art Credit LTD",
+    "DIRECT HEALTH SOLUTIONS LTD",
+    "Engineering and Development Solutions Limited",
+    "Environ Civil Engineering LTD",
+    "Escher Software Services UK Limited",
+    "Freelance Consultancy Pvt Ltd",
+    "GALAXY MANAGEMENT SOLUTIONS LIMITED",
+    "HELIOS RENEWABLE ENERGY SOLUTIONS LIMITED",
+    "HYDROTECH PIPING SYSTEMS LTD",
+    "IT Blackbelt Ltd",
+    "Kwality Vegetables & Fruit Ltd",
+    "LGM Engineering Limited",
+    "MAILWAY PACKAGING SOLUTIONS LIMITED",
+    "Orcion Systems Limited",
+    "PLATFORMED LTD",
+    "Precise Medicolegal Consulting LTD",
+    "Projex Solutions Ltd",
+    "Reynard High Voltage Solutions",
+    "SHARPER LABS HR AND LEGAL CONSULTANCY LTD",
+    "Six Degrees Technology Group Limited",
+    "Tieto Banktech UK Ltd",
+    "WAYNE TECHNOLOGY ENTERPRISES LTD"
+  ],
   "top_jobs": [
     {
       "job_id": "JH-0453",
@@ -82,7 +108,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 117d old (stale)"
+        "posted: 120d old (stale)"
       ]
     },
     {
@@ -103,7 +129,7 @@
         "sponsorship: register-inferred",
         "level: lead",
         "role fit: tier1",
-        "posted: 2d old"
+        "posted: 5d old"
       ]
     },
     {
@@ -124,7 +150,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 39d old"
+        "posted: 42d old"
       ]
     },
     {
@@ -145,7 +171,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 95d old (stale)"
+        "posted: 98d old (stale)"
       ]
     },
     {
@@ -166,28 +192,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 62d old (stale)"
-      ]
-    },
-    {
-      "job_id": "JH-0828",
-      "company": "Funding Xchange",
-      "role": "Senior DevOps/SRE Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5931886945?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 90,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "explicit",
-      "visa_confidence": "explicit",
-      "agency_posted": false,
-      "interview_score": 98,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: stated in JD",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 29d old"
+        "posted: 65d old (stale)"
       ]
     },
     {
@@ -209,6 +214,27 @@
         "level: mid (untitled)",
         "role fit: tier1",
         "posted: unknown age"
+      ]
+    },
+    {
+      "job_id": "JH-0828",
+      "company": "Funding Xchange",
+      "role": "Senior DevOps/SRE Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5931886945?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 90,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 96,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 32d old"
       ]
     },
     {
@@ -444,14 +470,14 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 42d old"
+        "posted: 45d old"
       ]
     },
     {
-      "job_id": "JH-0973",
-      "company": "Zopa Bank",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5959193106?se=8LeLYcvd8RGXhdcCTZvjAw&utm_medium=api&utm_source=1d9ce82d&v=4A16ED1210118FEA3DB28190037524D1647A0BFF",
+      "job_id": "JH-1046",
+      "company": "TP ICAP Group Services Ltd",
+      "role": "Senior DevOps Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5966006549?utm_medium=api&utm_source=1d9ce82d",
       "composite": 83,
       "coverage_pct": 100,
       "missing_terms": [],
@@ -465,7 +491,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 6d old"
+        "posted: 4d old"
       ]
     },
     {
@@ -486,7 +512,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 1d old"
+        "posted: 4d old"
       ]
     },
     {
@@ -507,7 +533,70 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 4d old"
+        "posted: 7d old"
+      ]
+    },
+    {
+      "job_id": "JH-1043",
+      "company": "Capgemini",
+      "role": "Senior SRE",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970804018?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 79,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 0d old"
+      ]
+    },
+    {
+      "job_id": "JH-0973",
+      "company": "Zopa Bank",
+      "role": "Senior Platform Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5959193106?se=8LeLYcvd8RGXhdcCTZvjAw&utm_medium=api&utm_source=1d9ce82d&v=4A16ED1210118FEA3DB28190037524D1647A0BFF",
+      "composite": 83,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 89,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 9d old"
+      ]
+    },
+    {
+      "job_id": "JH-1058",
+      "company": "Circle Group",
+      "role": "Site Reliability Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970730824?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 93,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 88,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 0d old"
       ]
     },
     {
@@ -528,70 +617,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 5d old"
-      ]
-    },
-    {
-      "job_id": "JH-0942",
-      "company": "Pearson",
-      "role": "Specialist, DevOps & SRE",
-      "url": "https://www.adzuna.co.uk/jobs/details/5957698459?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 89,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 7d old"
-      ]
-    },
-    {
-      "job_id": "JH-0966",
-      "company": "Pearson",
-      "role": "Specialist, DevOps & SRE",
-      "url": "https://www.adzuna.co.uk/jobs/details/5957974213?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 89,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 7d old"
-      ]
-    },
-    {
-      "job_id": "JH-0903",
-      "company": "Microlise",
-      "role": "Senior DevOps Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5939830323?se=eOY4MyXR8RGOYfWuCF2d0w&utm_medium=api&utm_source=1d9ce82d&v=E6A5ECACD1B7AD268617BE5FDD240A7EA7B43586",
-      "composite": 88,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 22d old"
+        "posted: 8d old"
       ]
     }
   ],
@@ -601,7 +627,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 119
+      "days_since": 122
     }
   ]
 }
