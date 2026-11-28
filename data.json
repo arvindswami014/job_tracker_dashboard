@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-18T23:02:08.706490",
+  "generated_at": "2026-11-28T06:50:55.496742",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
-  "cumulative_top25_count": 205,
+  "cumulative_top25_count": 211,
   "status_counts": {
-    "Discovered": 976,
+    "Discovered": 1024,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1226,
+      "count": 1219,
       "errors": 0
     },
     {
@@ -37,31 +37,53 @@
     }
   ],
   "new_sponsors": [
-    "180 Studios Software (UK) Limited",
-    "AI Technology Consulting ltd",
-    "AKA INNOVATIONS POWER & ELECTRICAL ENGINEERING LTD",
-    "Art Credit LTD",
-    "DIRECT HEALTH SOLUTIONS LTD",
-    "Engineering and Development Solutions Limited",
-    "Environ Civil Engineering LTD",
-    "Escher Software Services UK Limited",
-    "Freelance Consultancy Pvt Ltd",
-    "GALAXY MANAGEMENT SOLUTIONS LIMITED",
-    "HELIOS RENEWABLE ENERGY SOLUTIONS LIMITED",
-    "HYDROTECH PIPING SYSTEMS LTD",
-    "IT Blackbelt Ltd",
-    "Kwality Vegetables & Fruit Ltd",
-    "LGM Engineering Limited",
-    "MAILWAY PACKAGING SOLUTIONS LIMITED",
-    "Orcion Systems Limited",
-    "PLATFORMED LTD",
-    "Precise Medicolegal Consulting LTD",
-    "Projex Solutions Ltd",
-    "Reynard High Voltage Solutions",
-    "SHARPER LABS HR AND LEGAL CONSULTANCY LTD",
-    "Six Degrees Technology Group Limited",
-    "Tieto Banktech UK Ltd",
-    "WAYNE TECHNOLOGY ENTERPRISES LTD"
+    "51Folds.AI Limited",
+    "ADNFC Financial Consultants Ltd",
+    "ALPHA SAFETY SOLUTIONS LIMITED",
+    "Anemoi Marine Technologies Ltd",
+    "ARC Control Systems Ltd",
+    "Association of British Credit Unions Ltd",
+    "Audi Motorsport Technology Centre UK Limited",
+    "Clearfield Envirotech",
+    "Epoch AI Ltd",
+    "HIS TECH LTD",
+    "Hugh and Liam McQuaid T/A Humac Engineering",
+    "HVL Solutions Limited",
+    "Ironbridge Tech Limited",
+    "Justt Fintech UK Ltd",
+    "KM Development Consultancy Limited",
+    "Kodiaq Technologies Ltd",
+    "MACBRIT SOLUTIONS LIMITED",
+    "MAPS Trading Systems (UK) LLP",
+    "MAPS Trading Systems (UK) LLP",
+    "Mat-Tech joining technologies limited",
+    "Meridian IT Ltd",
+    "Nebumi Technologies UK Ltd.",
+    "Neobridge Solutions Limited",
+    "NPK Access Solutions (UK) Limited",
+    "NPK Access Solutions (UK) Limited",
+    "Oro Labs UK Limited",
+    "Oro Labs UK Limited",
+    "PARAGLIDE AI LIMITED",
+    "PGP TECH LTD",
+    "Pieterse Consulting Digital Solutions Ltd",
+    "Proso AI Technologies Ltd",
+    "Retrofit Clicks Ltd",
+    "Septic Tank Solutions Ltd",
+    "SNAP-ON BUSINESS SOLUTIONS LIMITED",
+    "SNAP-ON BUSINESS SOLUTIONS LIMITED",
+    "STARLIGHT LABS, INC LTD",
+    "STERLING CARE SOLUTIONS GROUP LIMITED",
+    "Summon Digital Ltd",
+    "Technical Professionals Limited (trading as LearnTech)",
+    "TECHNOLOGY STRATEGY ROLEPLAY",
+    "Techouse UK Ltd",
+    "Topframe Engineering Ltd",
+    "Totalfit Personal Training",
+    "Trend Tool Technology Ltd",
+    "V3 BUSINESS SOLUTIONS LTD",
+    "VIRTUS FINANCIAL PLANNING LIMITED",
+    "YOUR CHILDCARE SOLUTIONS LIMITED"
   ],
   "top_jobs": [
     {
@@ -108,28 +130,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 120d old (stale)"
-      ]
-    },
-    {
-      "job_id": "JH-1017",
-      "company": "Stripe",
-      "role": "Policy Lead, AI Infrastructure",
-      "url": "https://stripe.com/jobs/search?gh_jid=8334556",
-      "composite": 81,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "remote",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 86,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: lead",
-        "role fit: tier1",
-        "posted: 5d old"
+        "posted: 130d old (stale)"
       ]
     },
     {
@@ -150,7 +151,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 42d old"
+        "posted: 52d old"
       ]
     },
     {
@@ -171,7 +172,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 98d old (stale)"
+        "posted: 108d old (stale)"
       ]
     },
     {
@@ -192,7 +193,91 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 65d old (stale)"
+        "posted: 75d old (stale)"
+      ]
+    },
+    {
+      "job_id": "JH-0331",
+      "company": "Stripe",
+      "role": "Risk Strategist, Platform Risk Strategy",
+      "url": "https://stripe.com/jobs/search?gh_jid=7811937",
+      "composite": 81,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "remote",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 84,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 114d old (stale)"
+      ]
+    },
+    {
+      "job_id": "JH-1098",
+      "company": "Kaluza",
+      "role": "Site Reliability Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5974893744?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 87,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 98,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 6d old"
+      ]
+    },
+    {
+      "job_id": "JH-1097",
+      "company": "Kaluza",
+      "role": "Site Reliability Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5974900511?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 85,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 98,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 6d old"
+      ]
+    },
+    {
+      "job_id": "JH-1089",
+      "company": "Kaluza",
+      "role": "Platform Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5962880134?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 87,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 97,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 16d old"
       ]
     },
     {
@@ -217,6 +302,27 @@
       ]
     },
     {
+      "job_id": "JH-1107",
+      "company": "Fortinet",
+      "role": "Systems Engineer - Public Sector (Local Gov)",
+      "url": "https://www.adzuna.co.uk/jobs/details/5961469301?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 85,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 97,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 17d old"
+      ]
+    },
+    {
       "job_id": "JH-0828",
       "company": "Funding Xchange",
       "role": "Senior DevOps/SRE Engineer",
@@ -234,7 +340,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 32d old"
+        "posted: 42d old"
       ]
     },
     {
@@ -430,47 +536,45 @@
       ]
     },
     {
-      "job_id": "JH-0917",
-      "company": "Tenth Revolution Group",
-      "role": "Lead Data Engineer",
-      "url": "https://www.reed.co.uk/jobs/lead-data-engineer/57499978",
-      "composite": 87,
+      "job_id": "JH-1078",
+      "company": "Barclays",
+      "role": "Senior SRE Networks Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5979401437?se=5oRsVvjq8RGBRYtyv64vsA&utm_medium=api&utm_source=1d9ce82d&v=40599EA79D34AF33EA3498F959E48DD14E2C46BD",
+      "composite": 88,
       "coverage_pct": 100,
       "missing_terms": [],
       "has_draft": true,
-      "category": "explicit",
-      "visa_confidence": "explicit",
+      "category": "inferred",
+      "visa_confidence": "inferred",
       "agency_posted": false,
       "interview_score": 90,
       "score_reasons": [
         "ATS match 100% (weighted)",
-        "sponsorship: stated in JD",
-        "level: lead",
-        "role fit: tier2",
-        "posted: unknown age"
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 2d old"
       ]
     },
     {
-      "job_id": "JH-0927",
-      "company": "Nextech Group Limited",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5911401897?se=zOoaqHrW8RGzkfY_QG7FnA&utm_medium=api&utm_source=1d9ce82d&v=ABD4E0E926FF0F32148B65F489744BECCC1F342E",
-      "composite": 93,
-      "coverage_pct": 80,
-      "missing_terms": [
-        "developer platform"
-      ],
+      "job_id": "JH-1080",
+      "company": "Reddit",
+      "role": "Senior SRE, Site Experience",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978568725?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 84,
+      "coverage_pct": 100,
+      "missing_terms": [],
       "has_draft": true,
-      "category": "explicit",
-      "visa_confidence": "explicit",
+      "category": "inferred",
+      "visa_confidence": "inferred",
       "agency_posted": false,
       "interview_score": 90,
       "score_reasons": [
-        "ATS match 86% (weighted)",
-        "sponsorship: stated in JD",
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 45d old"
+        "posted: 3d old"
       ]
     },
     {
@@ -485,13 +589,13 @@
       "category": "inferred",
       "visa_confidence": "inferred",
       "agency_posted": false,
-      "interview_score": 90,
+      "interview_score": 89,
       "score_reasons": [
         "ATS match 100% (weighted)",
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 4d old"
+        "posted: 14d old"
       ]
     },
     {
@@ -506,34 +610,13 @@
       "category": "inferred",
       "visa_confidence": "inferred",
       "agency_posted": false,
-      "interview_score": 90,
+      "interview_score": 89,
       "score_reasons": [
         "ATS match 100% (weighted)",
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 4d old"
-      ]
-    },
-    {
-      "job_id": "JH-0991",
-      "company": "West Midlands Ambulance Service University NHS Foundation Trust",
-      "role": "Senior Infrastructure Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5961672162?se=PExjQVbe8RGDw-DoHL7Y9Q&utm_medium=api&utm_source=1d9ce82d&v=9E6FDA8C2BCCF88BDC4E776F4D6F13B589398153",
-      "composite": 79,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 7d old"
+        "posted: 14d old"
       ]
     },
     {
@@ -548,76 +631,13 @@
       "category": "inferred",
       "visa_confidence": "inferred",
       "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 0d old"
-      ]
-    },
-    {
-      "job_id": "JH-0973",
-      "company": "Zopa Bank",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5959193106?se=8LeLYcvd8RGXhdcCTZvjAw&utm_medium=api&utm_source=1d9ce82d&v=4A16ED1210118FEA3DB28190037524D1647A0BFF",
-      "composite": 83,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
       "interview_score": 89,
       "score_reasons": [
         "ATS match 100% (weighted)",
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 9d old"
-      ]
-    },
-    {
-      "job_id": "JH-1058",
-      "company": "Circle Group",
-      "role": "Site Reliability Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5970730824?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 93,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 0d old"
-      ]
-    },
-    {
-      "job_id": "JH-0970",
-      "company": "S&L IT PVT LTD",
-      "role": "DevOps Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5960800593?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 91,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 88,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 8d old"
+        "posted: 10d old"
       ]
     }
   ],
@@ -627,7 +647,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 122
+      "days_since": 132
     }
   ]
 }
