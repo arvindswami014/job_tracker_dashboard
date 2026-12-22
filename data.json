@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T05:00:04.939543",
+  "generated_at": "2026-12-22T05:52:50.821207",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
-  "cumulative_top25_count": 218,
+  "cumulative_top25_count": 221,
   "status_counts": {
-    "Discovered": 1083,
+    "Discovered": 1119,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1199,
+      "count": 1190,
       "errors": 0
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "reed",
-      "count": 325,
+      "count": 323,
       "errors": 0
     },
     {
@@ -37,86 +37,41 @@
     }
   ],
   "new_sponsors": [
-    "2K Polymer Systems Ltd",
-    "3 K's Engineering Company Limited",
-    "3DMA Technologies Limited",
-    "ADVANCE FLOORING SOLUTIONS LTD",
-    "Alvar Financial Services Limited",
-    "APEX WELLNESS SOLUTIONS LTD",
-    "Arc (U.K.) Systems Limited",
-    "Architectural Coating Solutions Ltd",
-    "ATLAS IMPORTS SOLUTIONS LTD",
-    "Atlas Security Solutions Limited",
-    "Behaviour Consulting Limited",
-    "Bharat Digital Limited",
-    "Clicks Technology Ltd",
-    "Cooper Energy Engineering Limited",
-    "Crop IQ Technology Ltd",
-    "Datalink Technology Limited",
-    "Deep Green Technologies LTD",
-    "dev logic consulting limited",
-    "Dooh It Global Limited",
-    "DP Cleantech UK Limited",
-    "ECLAT TECH LTD",
-    "Emerald Labs Ltd",
-    "Empyrean Digital Limited",
-    "etiCloud Limited",
-    "Flyer AI Ltd",
-    "Glean Technologies UK Limited",
-    "House of Kelly Consulting Ltd",
-    "Hyfire Wireless Fire Solutions Limited",
-    "Imola Labs Ltd",
-    "Instinct Digital Limited",
-    "Integrated Ecological Solutions Ltd",
-    "JMTechnical Manufacturing LTD",
-    "Joana Technologies Limited",
-    "KX Software Limited",
-    "KX Software Limited",
-    "LDN Financial Limited",
-    "Leo Design Systems Limited",
-    "Lorum Technologies (UK) Limited",
-    "M&L Digital Limited",
-    "Mediclaim Solutions Limited",
-    "Megastone Technology Consulting Limited",
-    "MTD Technology Limited",
-    "NASA TECHNOLOGIES LTD",
-    "Normal Computing UK Ltd",
-    "Normal Computing UK Ltd",
-    "Oceva Risk Solutions Ltd",
-    "OCG Software Ltd",
-    "Oxford Technical Solutions Limited",
-    "Page Digital Agency Limited",
-    "Poindexter Labs Ltd",
-    "Power Systems Engineering Limited",
-    "Pravas Sustainable Technologies LTD",
-    "Precision Ortho Labs Ltd (T/AS -PFSDental)",
-    "Purple Dots Technologies Limited",
-    "PV Fit ltd t/a Genfit",
-    "Pylon Labs Ltd",
-    "Realistic Resolutions Ltd T/A Support Solutions",
-    "Restyle Systems Ltd",
-    "Rotamat Limited t/a Huber Technology",
-    "Sai Accounting and Business Consultants Limited",
-    "Schiedel Chimney Systems Limited",
-    "Secure Trust Bank Public Limited Company",
-    "Sierra CP Engineering Ltd",
-    "Smarter Planet Solutions Limited",
-    "SOLVEAI UK LTD",
-    "SR DENTAL SOLUTIONS LTD",
-    "Stellanor Datacenters UK Limited",
-    "Strata Mechanical Engineering LTD",
-    "Teton.ai Ltd",
-    "Transcover Systems Limited",
-    "Tutman Fund Solutions Limited",
-    "VALUE TECH LABS LIMITED",
-    "Vertical Labs Limited",
-    "Verysell AI Limited",
-    "Vision One Safety Solutions Ltd",
-    "Vivanti Tech Limited",
-    "Wards Corner Community Benefit Society",
-    "WMT ENERGY SOLUTIONS LIMITED",
-    "ZEPHYR SOLUTIONS AND SERVICES LTD t/A ZEPHYR SOLUTIONS",
-    "Zumo Financial Services Limited"
+    "Aurifex Technologies Limited",
+    "AXENTRIQ SOFTWARE LTD",
+    "Beyond: Putting Data To Work Limited",
+    "Calibre Technologies Ltd",
+    "ECA EDUCATION CONSULTANCY LIMITED",
+    "ELE Advanced Technologies Limited",
+    "Galilei Labs Limited",
+    "Galilei Labs Limited",
+    "Globe Civil Engineering Ltd",
+    "Gutenberg Technology UK Limited",
+    "HALO TECHNOLOGIES EUROPE LIMITED",
+    "HappyRobot AI UK Limited",
+    "HI HOME TECHNOLOGY LTD",
+    "HI HOME TECHNOLOGY LTD",
+    "HW Consulting Engineers Limited",
+    "Infinite Orbits Space Systems Ltd.",
+    "MELLON AI LIMITED",
+    "MELLON AI LIMITED",
+    "Metcloud",
+    "MSS Mobile Technology Ltd",
+    "Opalene Consulting LLP",
+    "Raindrops Consulting Ltd",
+    "Red Technical Services Limited",
+    "RICHMOND HILL ENGINEERING LIMITED",
+    "SHIFT S CONSULTING",
+    "Silvi IT Ltd",
+    "Singhawali Food Limited T/A Yaduvanshi Authentic Indian Restaurant, Comely Bank",
+    "Subsea Technology & Rentals Ltd",
+    "Suntera Consulting Services (UK) Limited",
+    "Superconducting Technologies Northern Ireland Co., Ltd",
+    "Superconducting Technologies Northern Ireland Co., Ltd",
+    "SURFACE TECHNOLOGY INTERNATIONAL LIMITED",
+    "UNITED REMIT LIMITED",
+    "Winthrop Technologies UK Limited",
+    "Winthrop Technologies UK Limited"
   ],
   "top_jobs": [
     {
@@ -152,13 +107,13 @@
       "category": "remote",
       "visa_confidence": "explicit",
       "agency_posted": false,
-      "interview_score": 100,
+      "interview_score": 99,
       "score_reasons": [
         "ATS match 100% (weighted)",
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 2d old"
+        "posted: 8d old"
       ]
     },
     {
@@ -179,7 +134,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 2d old"
+        "posted: 8d old"
       ]
     },
     {
@@ -205,7 +160,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 148d old (stale)"
+        "posted: 154d old (stale)"
       ]
     },
     {
@@ -226,7 +181,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 126d old (stale)"
+        "posted: 132d old (stale)"
       ]
     },
     {
@@ -247,7 +202,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 70d old (stale)"
+        "posted: 76d old (stale)"
       ]
     },
     {
@@ -289,7 +244,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 60d old"
+        "posted: 66d old (stale)"
       ]
     },
     {
@@ -310,7 +265,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 24d old"
+        "posted: 30d old"
       ]
     },
     {
@@ -331,7 +286,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 24d old"
+        "posted: 30d old"
       ]
     },
     {
@@ -373,7 +328,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 34d old"
+        "posted: 40d old"
       ]
     },
     {
@@ -394,7 +349,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 35d old"
+        "posted: 41d old"
       ]
     },
     {
@@ -569,10 +524,31 @@
       ]
     },
     {
-      "job_id": "JH-1145",
-      "company": "Leonardo UK Ltd",
-      "role": "Senior Platform Engineer - Secure Operations",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001138533?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=48775070EFBFB390A236F9305664A6C41F4C8BF2",
+      "job_id": "JH-1189",
+      "company": "Sky",
+      "role": "Senior AI Platform Engineer (Cloud)",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6007884943?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=A515361C7944CE0755241E7A971772C52551713F",
+      "composite": 85,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 5d old"
+      ]
+    },
+    {
+      "job_id": "JH-1188",
+      "company": "Sky",
+      "role": "Senior AI Platform Engineer (Cloud)",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6007884945?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=2AEC49404C96E8A88C673B10AF20A239445F588F",
       "composite": 83,
       "coverage_pct": 100,
       "missing_terms": [],
@@ -586,7 +562,49 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 4d old"
+        "posted: 5d old"
+      ]
+    },
+    {
+      "job_id": "JH-1187",
+      "company": "BAE Systems",
+      "role": "Senior Platform Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015353920?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=D11473EB4A64EA28EA4E328675BBB11A9F81D582",
+      "composite": 79,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 1d old"
+      ]
+    },
+    {
+      "job_id": "JH-1145",
+      "company": "Leonardo UK Ltd",
+      "role": "Senior Platform Engineer - Secure Operations",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001138533?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=48775070EFBFB390A236F9305664A6C41F4C8BF2",
+      "composite": 83,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 89,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 10d old"
       ]
     },
     {
@@ -601,76 +619,13 @@
       "category": "inferred",
       "visa_confidence": "inferred",
       "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 4d old"
-      ]
-    },
-    {
-      "job_id": "JH-1142",
-      "company": "Leonardo UK Ltd",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001138545?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=CF5B6D099A4B2516102F7C9C439E09CDDEAEC7DA",
-      "composite": 81,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 4d old"
-      ]
-    },
-    {
-      "job_id": "JH-1146",
-      "company": "Leonardo UK Ltd",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001543626?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=0BF429C120C941D5B4E22C62B8FBAB57A0C9239B",
-      "composite": 81,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 4d old"
-      ]
-    },
-    {
-      "job_id": "JH-1138",
-      "company": "Hackajob Ltd",
-      "role": "Sr. DevOps Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5985973025?se=kF0G2g358RGB_ojapJDCLA&utm_medium=api&utm_source=1d9ce82d&v=22B286D71F1EB3E8A877D3E04ADB229D08100A1E",
-      "composite": 88,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
       "interview_score": 89,
       "score_reasons": [
         "ATS match 100% (weighted)",
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 14d old"
+        "posted: 10d old"
       ]
     }
   ],
@@ -680,7 +635,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 150
+      "days_since": 156
     }
   ]
 }
