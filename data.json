@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:52:50.821207",
+  "generated_at": "2026-12-22T10:00:05.114615",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1190,
+      "count": 1191,
       "errors": 0
     },
     {
@@ -32,47 +32,11 @@
     },
     {
       "name": "adzuna",
-      "count": 400,
-      "errors": 0
+      "count": 350,
+      "errors": 1
     }
   ],
-  "new_sponsors": [
-    "Aurifex Technologies Limited",
-    "AXENTRIQ SOFTWARE LTD",
-    "Beyond: Putting Data To Work Limited",
-    "Calibre Technologies Ltd",
-    "ECA EDUCATION CONSULTANCY LIMITED",
-    "ELE Advanced Technologies Limited",
-    "Galilei Labs Limited",
-    "Galilei Labs Limited",
-    "Globe Civil Engineering Ltd",
-    "Gutenberg Technology UK Limited",
-    "HALO TECHNOLOGIES EUROPE LIMITED",
-    "HappyRobot AI UK Limited",
-    "HI HOME TECHNOLOGY LTD",
-    "HI HOME TECHNOLOGY LTD",
-    "HW Consulting Engineers Limited",
-    "Infinite Orbits Space Systems Ltd.",
-    "MELLON AI LIMITED",
-    "MELLON AI LIMITED",
-    "Metcloud",
-    "MSS Mobile Technology Ltd",
-    "Opalene Consulting LLP",
-    "Raindrops Consulting Ltd",
-    "Red Technical Services Limited",
-    "RICHMOND HILL ENGINEERING LIMITED",
-    "SHIFT S CONSULTING",
-    "Silvi IT Ltd",
-    "Singhawali Food Limited T/A Yaduvanshi Authentic Indian Restaurant, Comely Bank",
-    "Subsea Technology & Rentals Ltd",
-    "Suntera Consulting Services (UK) Limited",
-    "Superconducting Technologies Northern Ireland Co., Ltd",
-    "Superconducting Technologies Northern Ireland Co., Ltd",
-    "SURFACE TECHNOLOGY INTERNATIONAL LIMITED",
-    "UNITED REMIT LIMITED",
-    "Winthrop Technologies UK Limited",
-    "Winthrop Technologies UK Limited"
-  ],
+  "new_sponsors": [],
   "top_jobs": [
     {
       "job_id": "JH-0453",
