@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T10:00:05.114615",
+  "generated_at": "2026-12-23T05:00:04.336184",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
   "cumulative_top25_count": 221,
   "status_counts": {
-    "Discovered": 1119,
+    "Discovered": 1122,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1191,
+      "count": 1182,
       "errors": 0
     },
     {
@@ -36,7 +36,13 @@
       "errors": 1
     }
   ],
-  "new_sponsors": [],
+  "new_sponsors": [
+    "Personatech UK Limited",
+    "PlatformX Communications Limited",
+    "Troy Techno Ltd",
+    "UKE Home Solutions Ltd",
+    "VeracIT Technologies Ltd"
+  ],
   "top_jobs": [
     {
       "job_id": "JH-0453",
@@ -77,7 +83,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 8d old"
+        "posted: 9d old"
       ]
     },
     {
@@ -98,7 +104,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 8d old"
+        "posted: 9d old"
       ]
     },
     {
@@ -124,7 +130,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 154d old (stale)"
+        "posted: 155d old (stale)"
       ]
     },
     {
@@ -145,7 +151,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 132d old (stale)"
+        "posted: 133d old (stale)"
       ]
     },
     {
@@ -166,7 +172,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 76d old (stale)"
+        "posted: 77d old (stale)"
       ]
     },
     {
@@ -208,49 +214,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 66d old (stale)"
-      ]
-    },
-    {
-      "job_id": "JH-1098",
-      "company": "Kaluza",
-      "role": "Site Reliability Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5974893744?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 87,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "explicit",
-      "visa_confidence": "explicit",
-      "agency_posted": false,
-      "interview_score": 96,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: stated in JD",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 30d old"
-      ]
-    },
-    {
-      "job_id": "JH-1097",
-      "company": "Kaluza",
-      "role": "Site Reliability Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/details/5974900511?utm_medium=api&utm_source=1d9ce82d",
-      "composite": 85,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "explicit",
-      "visa_confidence": "explicit",
-      "agency_posted": false,
-      "interview_score": 96,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: stated in JD",
-        "level: mid (untitled)",
-        "role fit: tier1",
-        "posted: 30d old"
+        "posted: 67d old (stale)"
       ]
     },
     {
@@ -292,7 +256,49 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 40d old"
+        "posted: 41d old"
+      ]
+    },
+    {
+      "job_id": "JH-1098",
+      "company": "Kaluza",
+      "role": "Site Reliability Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5974893744?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 87,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 95,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 31d old"
+      ]
+    },
+    {
+      "job_id": "JH-1097",
+      "company": "Kaluza",
+      "role": "Site Reliability Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/details/5974900511?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 85,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "explicit",
+      "visa_confidence": "explicit",
+      "agency_posted": false,
+      "interview_score": 95,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: stated in JD",
+        "level: mid (untitled)",
+        "role fit: tier1",
+        "posted: 31d old"
       ]
     },
     {
@@ -313,7 +319,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 41d old"
+        "posted: 42d old"
       ]
     },
     {
@@ -505,7 +511,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 5d old"
+        "posted: 6d old"
       ]
     },
     {
@@ -526,7 +532,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 5d old"
+        "posted: 6d old"
       ]
     },
     {
@@ -547,7 +553,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 1d old"
+        "posted: 2d old"
       ]
     },
     {
@@ -568,7 +574,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 10d old"
+        "posted: 11d old"
       ]
     },
     {
@@ -589,7 +595,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 10d old"
+        "posted: 11d old"
       ]
     }
   ],
@@ -599,7 +605,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 156
+      "days_since": 157
     }
   ]
 }
