@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T05:00:04.336184",
+  "generated_at": "2026-12-23T10:00:04.433710",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
   "cumulative_top25_count": 221,
   "status_counts": {
-    "Discovered": 1122,
+    "Discovered": 1124,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1182,
+      "count": 1178,
       "errors": 0
     },
     {
@@ -27,21 +27,20 @@
     },
     {
       "name": "reed",
-      "count": 323,
+      "count": 324,
       "errors": 0
     },
     {
       "name": "adzuna",
-      "count": 350,
-      "errors": 1
+      "count": 100,
+      "errors": 6
     }
   ],
   "new_sponsors": [
-    "Personatech UK Limited",
-    "PlatformX Communications Limited",
-    "Troy Techno Ltd",
-    "UKE Home Solutions Ltd",
-    "VeracIT Technologies Ltd"
+    "LIGHTHEARTED AI HEALTH LIMITED",
+    "Mitsubishi Electric Iconics Digital Solutions UK",
+    "SBS SOFTWARE LIMITED",
+    "Severn Systems Ltd"
   ],
   "top_jobs": [
     {
