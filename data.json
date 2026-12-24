@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T10:00:04.433710",
+  "generated_at": "2026-12-24T05:00:04.135745",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
-  "cumulative_top25_count": 221,
+  "cumulative_top25_count": 224,
   "status_counts": {
-    "Discovered": 1124,
+    "Discovered": 1134,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1178,
+      "count": 1167,
       "errors": 0
     },
     {
@@ -27,21 +27,16 @@
     },
     {
       "name": "reed",
-      "count": 324,
+      "count": 314,
       "errors": 0
     },
     {
       "name": "adzuna",
-      "count": 100,
-      "errors": 6
+      "count": 150,
+      "errors": 5
     }
   ],
-  "new_sponsors": [
-    "LIGHTHEARTED AI HEALTH LIMITED",
-    "Mitsubishi Electric Iconics Digital Solutions UK",
-    "SBS SOFTWARE LIMITED",
-    "Severn Systems Ltd"
-  ],
+  "new_sponsors": [],
   "top_jobs": [
     {
       "job_id": "JH-0453",
@@ -82,7 +77,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 9d old"
+        "posted: 10d old"
       ]
     },
     {
@@ -103,7 +98,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 9d old"
+        "posted: 10d old"
       ]
     },
     {
@@ -129,7 +124,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 155d old (stale)"
+        "posted: 156d old (stale)"
       ]
     },
     {
@@ -150,7 +145,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 133d old (stale)"
+        "posted: 134d old (stale)"
       ]
     },
     {
@@ -171,7 +166,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 77d old (stale)"
+        "posted: 78d old (stale)"
       ]
     },
     {
@@ -213,7 +208,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 67d old (stale)"
+        "posted: 68d old (stale)"
       ]
     },
     {
@@ -255,7 +250,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 41d old"
+        "posted: 42d old"
       ]
     },
     {
@@ -276,7 +271,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 31d old"
+        "posted: 32d old"
       ]
     },
     {
@@ -297,7 +292,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 31d old"
+        "posted: 32d old"
       ]
     },
     {
@@ -318,7 +313,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 42d old"
+        "posted: 43d old"
       ]
     },
     {
@@ -493,6 +488,27 @@
       ]
     },
     {
+      "job_id": "JH-1213",
+      "company": "EPAM Systems",
+      "role": "Senior Platform Engineering Consultant - Databricks",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011397278?se=wHbbJVf_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=1d9ce82d&v=33670E0C79A1D573499DDB22EFDB902BEC980D43",
+      "composite": 87,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 5d old"
+      ]
+    },
+    {
       "job_id": "JH-1189",
       "company": "Sky",
       "role": "Senior AI Platform Engineer (Cloud)",
@@ -510,7 +526,28 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 6d old"
+        "posted: 7d old"
+      ]
+    },
+    {
+      "job_id": "JH-1216",
+      "company": "Citi",
+      "role": "Senior Platform Engineer, Vice President - Citi",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6011281997?se=wHbbJVf_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=1d9ce82d&v=5034CB0A81C4078836D93B2551A5F8B3B41EBE94",
+      "composite": 85,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 5d old"
       ]
     },
     {
@@ -531,15 +568,15 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 6d old"
+        "posted: 7d old"
       ]
     },
     {
-      "job_id": "JH-1187",
-      "company": "BAE Systems",
-      "role": "Senior Platform Engineer",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015353920?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=D11473EB4A64EA28EA4E328675BBB11A9F81D582",
-      "composite": 79,
+      "job_id": "JH-1208",
+      "company": "Hackajob Ltd",
+      "role": "Senior Platform SRE",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018506423?utm_medium=api&utm_source=1d9ce82d",
+      "composite": 83,
       "coverage_pct": 100,
       "missing_terms": [],
       "has_draft": true,
@@ -552,49 +589,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 2d old"
-      ]
-    },
-    {
-      "job_id": "JH-1145",
-      "company": "Leonardo UK Ltd",
-      "role": "Senior Platform Engineer - Secure Operations",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001138533?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=48775070EFBFB390A236F9305664A6C41F4C8BF2",
-      "composite": 83,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 89,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 11d old"
-      ]
-    },
-    {
-      "job_id": "JH-1150",
-      "company": "Leonardo UK Ltd",
-      "role": "Senior Platform Engineer - Secure Operations",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6001543630?se=Tuh03A358RGqHfzX757Zeg&utm_medium=api&utm_source=1d9ce82d&v=BAA255B0B20F0EB111D1D69F1EF06C02E2FCA455",
-      "composite": 83,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 89,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 11d old"
+        "posted: 1d old"
       ]
     }
   ],
@@ -604,7 +599,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 157
+      "days_since": 158
     }
   ]
 }
