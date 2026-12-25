@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T10:00:04.573360",
+  "generated_at": "2026-12-25T05:00:04.253799",
   "visa_deadline": "2026-12-01T00:00:00",
   "weekly_goal": 35,
   "applied_this_week": 0,
   "cumulative_top25_count": 225,
   "status_counts": {
-    "Discovered": 1146,
+    "Discovered": 1149,
     "Queued (agent)": 37,
     "Applied": 2
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "greenhouse",
-      "count": 1167,
+      "count": 1159,
       "errors": 0
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "reed",
-      "count": 311,
+      "count": 314,
       "errors": 0
     },
     {
@@ -36,15 +36,7 @@
       "errors": 0
     }
   ],
-  "new_sponsors": [
-    "Advanced Fibreoptic Engineering Limited",
-    "Carta Technologies Limited",
-    "Carta Technologies Limited",
-    "Kopal IT Solutions Ltd",
-    "Leemark Engineering (Hayes) Ltd",
-    "ProTrust Consulting Limited",
-    "THE BANK HOUSE BAR &  RESTAURANT LTD"
-  ],
+  "new_sponsors": [],
   "top_jobs": [
     {
       "job_id": "JH-0453",
@@ -85,7 +77,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 10d old"
+        "posted: 11d old"
       ]
     },
     {
@@ -106,7 +98,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 10d old"
+        "posted: 11d old"
       ]
     },
     {
@@ -132,7 +124,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 156d old (stale)"
+        "posted: 157d old (stale)"
       ]
     },
     {
@@ -153,7 +145,7 @@
         "sponsorship: stated in JD",
         "level: manager",
         "role fit: tier1",
-        "posted: 134d old (stale)"
+        "posted: 135d old (stale)"
       ]
     },
     {
@@ -174,7 +166,7 @@
         "sponsorship: register-inferred",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 78d old (stale)"
+        "posted: 79d old (stale)"
       ]
     },
     {
@@ -216,7 +208,7 @@
         "sponsorship: stated in JD",
         "level: senior",
         "role fit: tier1",
-        "posted: 68d old (stale)"
+        "posted: 69d old (stale)"
       ]
     },
     {
@@ -258,7 +250,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 42d old"
+        "posted: 43d old"
       ]
     },
     {
@@ -279,7 +271,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 32d old"
+        "posted: 33d old"
       ]
     },
     {
@@ -300,7 +292,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 32d old"
+        "posted: 33d old"
       ]
     },
     {
@@ -321,7 +313,7 @@
         "sponsorship: stated in JD",
         "level: mid (untitled)",
         "role fit: tier1",
-        "posted: 43d old"
+        "posted: 44d old"
       ]
     },
     {
@@ -513,7 +505,7 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 5d old"
+        "posted: 6d old"
       ]
     },
     {
@@ -522,27 +514,6 @@
       "role": "Senior DevOps Engineer - Trading & Supply",
       "url": "https://www.adzuna.co.uk/jobs/land/ad/6009936036?se=fHb5DYH_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=1d9ce82d&v=B5D2F65DD08B83EF5F9BF39687CA7C7E4E0B1FB5",
       "composite": 87,
-      "coverage_pct": 100,
-      "missing_terms": [],
-      "has_draft": true,
-      "category": "inferred",
-      "visa_confidence": "inferred",
-      "agency_posted": false,
-      "interview_score": 90,
-      "score_reasons": [
-        "ATS match 100% (weighted)",
-        "sponsorship: register-inferred",
-        "level: senior",
-        "role fit: tier1",
-        "posted: 6d old"
-      ]
-    },
-    {
-      "job_id": "JH-1189",
-      "company": "Sky",
-      "role": "Senior AI Platform Engineer (Cloud)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6007884943?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=A515361C7944CE0755241E7A971772C52551713F",
-      "composite": 85,
       "coverage_pct": 100,
       "missing_terms": [],
       "has_draft": true,
@@ -576,14 +547,14 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 5d old"
+        "posted: 6d old"
       ]
     },
     {
-      "job_id": "JH-1188",
-      "company": "Sky",
-      "role": "Senior AI Platform Engineer (Cloud)",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6007884945?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=2AEC49404C96E8A88C673B10AF20A239445F588F",
+      "job_id": "JH-1208",
+      "company": "Hackajob Ltd",
+      "role": "Senior Platform SRE",
+      "url": "https://www.adzuna.co.uk/jobs/details/6018506423?utm_medium=api&utm_source=1d9ce82d",
       "composite": 83,
       "coverage_pct": 100,
       "missing_terms": [],
@@ -597,7 +568,28 @@
         "sponsorship: register-inferred",
         "level: senior",
         "role fit: tier1",
-        "posted: 7d old"
+        "posted: 2d old"
+      ]
+    },
+    {
+      "job_id": "JH-1187",
+      "company": "BAE Systems",
+      "role": "Senior Platform Engineer",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6015353920?se=mGsaR8z98RGwR-gctU1baw&utm_medium=api&utm_source=1d9ce82d&v=D11473EB4A64EA28EA4E328675BBB11A9F81D582",
+      "composite": 79,
+      "coverage_pct": 100,
+      "missing_terms": [],
+      "has_draft": true,
+      "category": "inferred",
+      "visa_confidence": "inferred",
+      "agency_posted": false,
+      "interview_score": 90,
+      "score_reasons": [
+        "ATS match 100% (weighted)",
+        "sponsorship: register-inferred",
+        "level: senior",
+        "role fit: tier1",
+        "posted: 4d old"
       ]
     }
   ],
@@ -607,7 +599,7 @@
       "company": "Apple",
       "role_title": "Site Reliability Engineer (SRE), Observability",
       "applied_date": "2026-07-19",
-      "days_since": 158
+      "days_since": 159
     }
   ]
 }
